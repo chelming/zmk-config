@@ -4,7 +4,7 @@ on:
     paths:
       - "config/swept_corne*"
       - "build/build_swept_corne.yaml"
-      - ".github/workflows/build_swept_corne.yml"  
+      - ".github/workflows/build_swept_corne.yaml"  
   workflow_dispatch:
 
 jobs:

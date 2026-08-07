@@ -4,7 +4,7 @@ on:
     paths:
       - "config/nice_nano_reset*"
       - "build/build_nice_nano_reset.yaml"
-      - ".github/workflows/build_nice_nano_reset.yml"  
+      - ".github/workflows/build_nice_nano_reset.yaml"  
   workflow_dispatch:
 
 jobs:

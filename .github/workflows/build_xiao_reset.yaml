@@ -4,7 +4,7 @@ on:
     paths:
       - "config/xiao_reset*"
       - "build/build_xiao_reset.yaml"
-      - ".github/workflows/build_xiao_reset.yml"  
+      - ".github/workflows/build_xiao_reset.yaml"  
   workflow_dispatch:
 
 jobs:

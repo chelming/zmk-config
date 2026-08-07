@@ -4,7 +4,7 @@ on:
     paths:
       - "config/booxiedaisy*"
       - "build/build_booxiedaisy.yaml"
-      - ".github/workflows/build_booxiedaisy.yml"  
+      - ".github/workflows/build_booxiedaisy.yaml"  
   workflow_dispatch:
 
 jobs:
